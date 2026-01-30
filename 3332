@@ -7,7 +7,7 @@ local SaveManager = loadstring(game:HttpGet(repo .. 'addons/SaveManager.lua'))()
 local Window = Library:CreateWindow({
 
 
-    Title = 'Example menu',
+    Title = '                    NexusVision[Counter blox 2]',
     Center = true,
     AutoShow = true,
     TabPadding = 8,
